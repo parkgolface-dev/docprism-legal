@@ -1,5 +1,14 @@
 [
  {
+  "versionCode": 52,
+  "versionName": "4.20.0",
+  "date": "2026-12-10",
+  "notes": {
+   "ko": "영상·음악·녹음 파일을 거의 다 재생합니다 — WMV·WMA·AVI·FLV·MPG·VOB·RM, AC3·DTS 소리가 든 MKV, APE·WavPack·AIFF·DSF, MIDI·벨소리까지. 소리나 화면이 안 나오면 메뉴에서 「다른 재생 방식으로」를 눌러 보세요. 무료·광고 없음·과금 없음.",
+   "en": "Plays almost any video or audio — WMV, WMA, AVI, FLV, MPG, VOB, RM, MKV with AC3/DTS sound, APE, WavPack, AIFF, DSF, MIDI and ringtones. If there is no sound or picture, tap “Try another player” in the menu. Free, no ads, no in-app charges."
+  }
+ },
+ {
   "versionCode": 51,
   "versionName": "4.19.0",
   "date": "2026-12-10",
