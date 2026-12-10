@@ -1,5 +1,14 @@
 [
  {
+  "versionCode": 53,
+  "versionName": "4.21.0",
+  "date": "2026-12-11",
+  "notes": {
+   "ko": "압축 파일 안의 파일을 바로 엽니다 — ZIP·7Z·RAR·알집(ALZ·EGG)·TAR·ISO 등, 압축 안의 압축까지. 한글 이름 ZIP도 깨지지 않습니다. 영상 옆의 자막(SMI·SRT·ASS)이 저절로 나오고, 한셀·한쇼 파일도 열립니다. 무료·광고 없음·과금 없음.",
+   "en": "Open files inside archives directly — ZIP, 7Z, RAR, ALZ, EGG, TAR, ISO and more, including archives inside archives. Korean ZIP file names display correctly. Subtitles (SMI, SRT, ASS) next to a video now show automatically. Hancom Cell and Show (.cell, .show) files open too. Free, no ads, no in-app purchases."
+  }
+ },
+ {
   "versionCode": 52,
   "versionName": "4.20.0",
   "date": "2026-12-10",
