@@ -1,0 +1,11 @@
+[
+ {
+  "versionCode": 50,
+  "versionName": "4.18.9",
+  "date": "2026-12-10",
+  "notes": {
+   "ko": "어떤 파일이든 열립니다 — 모르는 형식은 파일 정보·글자 조각·16진수로 보여 줍니다. SQLite 데이터베이스, APK 정보(이름·버전·권한), xz 압축, 확장자 없는 글·영상·소리도 열립니다. 무료·광고 없음·과금 없음.",
+   "en": "Open any file — unknown formats show file info, readable strings and a hex view. SQLite databases, APK details (name, version, permissions), .xz archives, and files without an extension (text, video, audio) now open. Free, no ads, no payments."
+  }
+ }
+]
