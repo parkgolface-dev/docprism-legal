@@ -1,5 +1,14 @@
 [
  {
+  "versionCode": 54,
+  "versionName": "4.22.0",
+  "date": "2026-12-11",
+  "notes": {
+   "ko": "더 많은 파일을 엽니다 — 카메라 RAW 사진(CR2·CR3·NEF·ARW·DNG 등)·JPEG XL, 도면(DXF·DWG), 전자책(MOBI·AZW3·FB2·DjVu), 만화(CBR·CB7), 도움말(CHM)·XPS·MHT, Pages·Numbers·Keynote, Visio, 지도(GPX·KML). 무료·광고 없음·과금 없음.",
+   "en": "Opens even more files — camera RAW photos (CR2·CR3·NEF·ARW·DNG…), JPEG XL, drawings (DXF·DWG), e-books (MOBI·AZW3·FB2·DjVu), comics (CBR·CB7), help files (CHM), XPS, MHT web archives, Pages·Numbers·Keynote, Visio, and GPS maps (GPX·KML). Free, no ads, no in-app purchases."
+  }
+ },
+ {
   "versionCode": 53,
   "versionName": "4.21.0",
   "date": "2026-12-11",
