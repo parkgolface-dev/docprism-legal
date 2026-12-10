@@ -1,6 +1,6 @@
 # DocPrism 개인정보처리방침 (Privacy Policy)
 
-시행일: 2026-09-17
+시행일: 2026-12-10 (이전 판: 2026-09-17)
 
 ## 요약
 
@@ -8,8 +8,11 @@
 
 ## 상세
 
-- **문서 처리**: 열람하는 모든 문서(HWP, PDF, DOCX 등)는 **기기 안에서만** 처리됩니다. 문서 내용, 파일명, 사용 기록 등 어떤 정보도 외부로 전송되지 않습니다.
-- **네트워크 사용**: 앱이 네트워크를 사용하는 경우는 단 하나 — **업데이트 확인**(GitHub 에 저장된 버전 정보 JSON 조회 및 새 버전 APK 다운로드)뿐입니다. 이 과정에서 기기 정보나 식별자를 보내지 않습니다.
+- **문서 처리**: 열람하는 모든 파일(HWP, PDF, DOCX, 사진, 영상, 3D 모델 등)은 **기기 안에서만** 처리됩니다. 파일 내용, 파일 이름, 사용 기록 등 어떤 정보도 외부로 전송되지 않습니다.
+- **네트워크 사용**: 앱이 네트워크를 쓰는 경우는 **업데이트 확인**뿐입니다.
+  - **업데이트 소식 확인**: 새 버전의 바뀐 내용을 알려 드리기 위해, 공개된 소식 파일 하나(GitHub 에 올려 둔 `changelog.json`)를 앱을 켤 때와 몇 시간에 한 번 내려받습니다. 이때 기기 정보·식별자·사용 기록은 보내지 않습니다. 푸시 알림 서비스(FCM 등)는 쓰지 않습니다.
+  - **앱 업데이트**: 새 버전 내려받기와 설치는 Google Play 가 처리합니다.
+- **알림**: 새 버전이 나오면 휴대폰 알림으로 알려 드립니다. 알림은 기기 안에서 만들어지며, 알림 권한을 허용하지 않아도 앱의 모든 기능을 쓸 수 있습니다.
 - **광고·분석·추적**: 광고 SDK, 분석(Analytics) SDK, 크래시 리포팅 등 제3자 추적 도구를 일절 포함하지 않습니다.
 - **계정**: 회원가입·로그인이 없습니다.
 
@@ -17,22 +20,22 @@
 
 | 권한 | 용도 |
 |---|---|
-| 인터넷(INTERNET) | 업데이트 확인·다운로드에만 사용 |
-| 앱 설치 요청(REQUEST_INSTALL_PACKAGES) | 다운로드한 업데이트 APK 의 설치 화면 호출 |
+| 인터넷(INTERNET) | 업데이트 소식 확인에만 사용 |
+| 알림(POST_NOTIFICATIONS, **선택**) | 새 버전 알림 표시 |
+| 앱 설치 요청(REQUEST_INSTALL_PACKAGES) | Play 스토어판에서는 쓰지 않습니다(예전 직접 배포판의 업데이트 설치용) |
 | 모든 파일 접근(MANAGE_EXTERNAL_STORAGE, **선택**) | 내장 탐색기로 기기 전체 폴더를 탐색할 때만 사용. 읽기 전용으로만 사용하며, 파일 내용·목록을 외부로 보내지 않음. 미허용 시 아래 SAF 방식으로 동작 |
 | 폴더 접근(SAF, 사용자가 직접 지정) | 사용자가 선택한 폴더만 읽기 접근 |
 
 ## 문의
 
-- GitHub: https://github.com/parkgolface-dev/docprism/issues
 - 이메일: blue2fly.kr@gmail.com
 
 ---
 
 # Privacy Policy (English)
 
-Effective date: 2026-09-17
+Effective date: 2026-12-10 (previous version: 2026-09-17)
 
-**DocPrism collects no personal data.** All documents are processed entirely on-device; nothing is transmitted. The only network activity is the update check (fetching a version JSON and, on user request, the new APK from GitHub Releases) which sends no device identifiers. The app contains no ads, analytics, or third-party tracking SDKs, and has no accounts. Storage access is limited to folders the user explicitly picks via Android's Storage Access Framework.
+**DocPrism collects no personal data.** All files are processed entirely on-device; nothing about your files or usage is transmitted. The only network activity is the update check: the app downloads one public file (`changelog.json`, hosted on GitHub) when it starts and once every few hours, so it can tell you what changed in a new version. This request sends no device identifiers or usage data, and no push service (such as FCM) is used. Downloading and installing new versions is handled by Google Play. New-version notifications are created on the device; the notification permission is optional. The app contains no ads, analytics, or third-party tracking SDKs, and has no accounts. Storage access is limited to folders the user picks via Android's Storage Access Framework, or, if the user grants it, read-only all-files access for the built-in file explorer.
 
-Contact: https://github.com/parkgolface-dev/docprism/issues
+Contact: blue2fly.kr@gmail.com
