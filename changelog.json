@@ -1,5 +1,14 @@
 [
  {
+  "versionCode": 51,
+  "versionName": "4.19.0",
+  "date": "2026-12-10",
+  "notes": {
+   "ko": "새로 열리는 파일 — 3D 모델(STL·OBJ·GLB·3MF·FBX 등), 포토샵 PSD 미리보기, Outlook 메일(msg), 인증서 정보, 7z·RAR 안의 파일 목록. 업데이트 소식 화면과 새 버전 알림(선택)도 생겼습니다. 무료·광고 없음·과금 없음.",
+   "en": "New: 3D models (STL, OBJ, GLB, 3MF, FBX and more), Photoshop PSD preview, Outlook .msg mail, certificate details, and file lists inside 7z and RAR archives. Plus a What's new screen and optional new-version notifications. Free, no ads, no payments."
+  }
+ },
+ {
   "versionCode": 50,
   "versionName": "4.18.9",
   "date": "2026-12-10",
