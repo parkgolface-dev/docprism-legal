@@ -1,5 +1,14 @@
 [
  {
+  "versionCode": 55,
+  "versionName": "4.22.1",
+  "date": "2026-12-17",
+  "notes": {
+   "ko": "문서 엔진 업데이트(marked 18.4.2) — 문서 보기 결과는 그대로이며 안정성·호환성이 좋아졌습니다. 무료·광고 없음·과금 없음.",
+   "en": "Document engine update (marked 18.4.2) — same rendering, better stability and compatibility. Free · No ads · No in-app charges."
+  }
+ },
+ {
   "versionCode": 54,
   "versionName": "4.22.0",
   "date": "2026-12-11",
