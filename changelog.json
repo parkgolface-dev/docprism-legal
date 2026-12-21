@@ -1,5 +1,14 @@
 [
  {
+  "versionCode": 56,
+  "versionName": "4.22.2",
+  "date": "2026-12-21",
+  "notes": {
+   "ko": "휴대폰을 세로로 들어도 가로로 잠겨 있던 문제를 고쳤습니다 — 이제 「가로로 넓게 보기」는 지금 보는 문서에만 걸립니다. PDF를 가로로 보면 쪽을 화면 가득 넓게 보여 주고, 화면을 누르면 메뉴가 나옵니다.",
+   "en": "Fixed documents staying locked in landscape even when you hold your phone upright — \"Wide view\" now applies only to the document you are viewing. PDFs in landscape now fill the screen; tap to show the menus."
+  }
+ },
+ {
   "versionCode": 55,
   "versionName": "4.22.1",
   "date": "2026-12-17",
