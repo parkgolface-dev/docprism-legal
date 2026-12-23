@@ -1,5 +1,14 @@
 [
  {
+  "versionCode": 57,
+  "versionName": "4.22.3",
+  "date": "2026-12-24",
+  "notes": {
+   "ko": "문서 엔진 업데이트(rhwp 0.9.3,marked 18.4.4) — 문서 보기 결과는 그대로이며 안정성·호환성이 좋아졌습니다. 무료·광고 없음·과금 없음.",
+   "en": "Document engine update (rhwp 0.9.3,marked 18.4.4) — same rendering, better stability and compatibility. Free · No ads · No in-app charges."
+  }
+ },
+ {
   "versionCode": 56,
   "versionName": "4.22.2",
   "date": "2026-12-21",
