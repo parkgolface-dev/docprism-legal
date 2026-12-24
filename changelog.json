@@ -1,5 +1,14 @@
 [
  {
+  "versionCode": 58,
+  "versionName": "4.22.4",
+  "date": "2026-12-24",
+  "notes": {
+   "ko": "메일에 붙어 온 한글 문서(hwpx·hwp)를 DocPrism으로 바로 열 수 있습니다. 읽지 못하는 파일이나 보안·손상 문서는 이유를 안내합니다.",
+   "en": "Open Hangul documents (HWPX, HWP) attached to emails directly in DocPrism. If a file cannot be read, or is protected or damaged, the app now tells you why."
+  }
+ },
+ {
   "versionCode": 57,
   "versionName": "4.22.3",
   "date": "2026-12-24",
