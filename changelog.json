@@ -1,5 +1,14 @@
 [
  {
+  "versionCode": 60,
+  "versionName": "4.23.0",
+  "date": "2027-01-02",
+  "notes": {
+   "ko": "소리 내어 읽기를 추가했습니다 — 글·웹 문서·워드·한글·PDF·스캔 문서를 한국어·영어·일본어·중국어·스페인어·프랑스어·독일어로 읽어 줍니다. 다른 언어는 「언어팩」에서 골라 받을 수 있고, 사진 글자 읽기도 같은 언어를 지원합니다.",
+   "en": "New: Read aloud. DocPrism can now read text, web, Word, Hangul (HWP), PDF and scanned documents in Korean, English, Japanese, Chinese, Spanish, French and German. Download more languages in \"Language packs\"; text recognition for photos supports the same languages."
+  }
+ },
+ {
   "versionCode": 59,
   "versionName": "4.22.5",
   "date": "2026-12-31",
